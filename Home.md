@@ -74,6 +74,33 @@ https://reception.abc.net.au/ тв 📺
   | </tr>
   | </table>
 
+
+<style>
+--
+  | .note_do { background: #c40233; color:white; border:0; padding:2px 3px }
+  | .note_re { background: #e16b1a; color:white; border:0; padding:2px 3px }
+  | .note_mi { background: #eac100; color:white; border:0; padding:2px 3px }
+  | .note_fa { background: #00a368; color:white; border:0; padding:2px 3px }
+  | .note_sol { background: #00b2b0; color:white; border:0; padding:2px 3px }
+  | .note_la { background: #0088bf; color:white; border:0; padding:2px 3px }
+  | .note_si { background: #624579; color:white; border:0; padding:2px 3px }
+  | .note_num { background: #eee; padding:2px 3px }
+  | .note_rep { background: #aaa; color:#444; padding:2px 3px }
+  |  
+  | .unchanged {  }
+  | .removed { background: #e16b1a }
+  | .moved { background: #eac100 }
+  |  
+  | .tri { background: #c40233; color: white }
+  | .pal { background: #e16b1a; color: white }
+  | .dou { background: #eac100 }
+  | .seq { background: #00a368 }
+  | .right { float:right;font-style:italic }
+  |  
+  | </style>
+
 <!--EndFragment-->
+</body>
+</html>
 </body>
 </html>
