@@ -1,6 +1,8 @@
 
 https://github.com/barionleg/rugisst
 
+one more dbRhÄiN project at other time continum:
+
 about how g=д and A=Ä or Å, when script dugger!
 
 🗺️ 🌏 🌎 🌍 ☯︎ 🔵 🔴 🟠 🌖 💀 𖣐 🧵 🚩 ▶︎ •၊၊||၊|။|||| | 📗📓📖 ❄️ 🌸 🧠 🍃 🌔📚🧬 🧿⃤ 🌑🕸 🌿 𖦹 ♻️ 🌱 𒅒𒈔𒅒𒇫𒄆 𖤓 ☾𖤓 ☾ 🌐 ☄ 🪐 🌕 ☄️ ✈︎𝄃𝄃𝄂𝄂𝄀𝄁𝄃𝄂𝄂𝄃  ☾☼ 🤍 ⋆⭒˚｡⋆ 🌳 ︻ デ 💥 ▄︻デ══━一💥 ☁︎ ✿ 🃜🃚🃖🃁🂭🂺 𓅰 𓅬 𓅭 𓅮 𓅯 ˚˖𓍢ִ໋🦢˚ 𖠋 👽 𑁍 ❀ ❤️ 🔥 ✨ 🌅  🛰️ 💡 🧡 ⚝ 💎 💎💰 💚 ❤︎ 👾 🎸 𝄞 𓍼ོ ⸙ ✍🏻 <𝟑 𖤍  ୭  🧷 ✧ ˚.  ᵎᵎ  🎀 ♃♃♃♃ 🛤️  🩰  🎰 🏛️ 🌊 🪴 🏝️ 💪 𓀡 📦 📢 🀢 ♪ 👉 ∞ ˚ ༘ 🦕𖦹⋆｡˚ 
