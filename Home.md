@@ -1,5 +1,10 @@
 # [Welcome to the froide wiki!](https://github.com/barionleg/froide/wiki/)
 
+https://barionleg.github.io/froide/daas.html
+
+![image](https://github.com/user-attachments/assets/0eb88d80-5364-40a8-b6d8-120d5abe4669)
+
+
 https://www.youtube.com/watch?v=-tJYN-eG1zk
 
 🌟 STARWORdS [$TAЯRДBÅ℞d'°©] & other concepts at same place of frö Idé [ibuA, იბია, ჩვენი წინაპრების ღვაწლის პ₽უბლიკაცია ... მოგეხსენებათ, თუ როგორ უჩვენებდნენ ე.წ. პირდაპირ ეთერში კოსმოსში პირველი ვადამიანის გაშვებას, თუმცა ყველაფერი ასობით წელიწადი გასაიდუმლოებული იყო. ბევრად უფრო ნაკლები საიდუმლოებები 50 წელიწადი ინახებოდა ბანკში, იგივე პრინციპია ნათხოვარი, როგორც მსოფლიოშედევრების პუბლიკაციაში ... ]
