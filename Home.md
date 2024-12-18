@@ -1,5 +1,13 @@
 # [Welcome to the froide wiki!](https://github.com/barionleg/froide/wiki/)
 
+
+https://barionleg.github.io/froide/index.html
+
+![image](https://github.com/user-attachments/assets/ddae1da0-b112-4e09-b1f2-bb5405657e51)
+
+
+
+
 https://barionleg.github.io/froide/daas.html
 
 ![image](https://github.com/user-attachments/assets/0eb88d80-5364-40a8-b6d8-120d5abe4669)
