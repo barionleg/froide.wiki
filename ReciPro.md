@@ -3,8 +3,11 @@
 
 ![image](https://github.com/user-attachments/assets/7c7b99dc-519b-4d17-bb47-4ff79f704d41)
 
+manuals:
 
 https://ibanknatoprad.github.io/ReciPro/ReciProSetoOhtsuka2022.pdf
+
+https://ibanknatoprad.github.io/ReciPro/mendelevis/uR_ReciProSetoOhtsuka2022.html
 
 ![image](https://github.com/user-attachments/assets/c021e171-373b-4406-9280-2f1dcac23b3a)
 
