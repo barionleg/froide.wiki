@@ -1,4 +1,7 @@
+[glexi](https://github.com/barionleg/froide/wiki/glexi/)
 
+
+https://barionleg.github.io/froide/glexi.html
 
 
 пикник, во славу РАЙХ НИК, 
