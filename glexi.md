@@ -3,6 +3,7 @@
 
 https://barionleg.github.io/froide/glexi.html
 
+https://audio.com/ibml/audio/aus-ter-e-ich
 
 пикник, во славу РАЙХ НИК, 
 
@@ -33,3 +34,14 @@ https://barionleg.github.io/froide/glexi.html
 Да Бордовый Кремль Лёвы,
 и пусть пересказы, нашых цензоров не встанут! 
 глоск вам  всем желающим, нам счастье, и тем всем!
+
+___
+___
+
+golf Listen Audio₽odçasть of 'Audiobo'©K ЛØIbuAbook koodAudIი₾: 
+
+https://audio.com/ibml/audio/austereich 
+
+AUS TER E ICH & Automatisches Speech Tålkning Ereicht თუ ვერ გაიგებთ ჹ'ლექსს, ასაღელვებელი ნუ გეგონებათ, ვინაიდან ჰერაკლოგლიფები უხვად ააქვს და თან вардигинали Physic Chemie ენად ძიალექტზედაა ... ერთი სახალისო ცნობა მაქვს ფილოლოგინშებისათვის, რაც მოიცავს ამბავს, რომ 1854 წლის სამედიცინო სამხედრო სდრავოჩნიკში აბრევიატურები ხელუხლებელია და გამოდის შეცდომით მიმდინარეობს მედიცინა ბევრი განხრით ... გიწვევთ გენეტიკურად გასახსენებლად ... Austereich. Aus Ter e Ich. alternative: Automatisches Speech Tålkning Ereicht. pique-nique pour vivre le ₽ich NICK, MERCI pour RSA grand ₽aPpa le ₽oubli© ! quand vous entrez dans le wagon de rétro ; Le répartiteur rétro annonce à toutes les stations de Métro: ₽ick ₽ocket AN BOARD ... tralala ... CKonishiva?! comm on! ₽Riks ₽ROCKet au ₽bård Is nous protégera tous, Des astéroïdes, des comètes et des météores, nous sommes entièrement à bord de L'ARGONAutilus; Et qu'il soit immortel sur Yttrestahun, Nous tous à Bételgeuse, qui partons sur un radeau TERRE, et nous dirons quand nous y serons et nous nous tiendrons debout, en orbite autour de Bételgeuse pour toujours : Au revoir, Au revoir JUPITER, et merci à tous! ceux qui ont codé le nôtre a été écrit au début, des temps pour que nous sommes de vie en vie, et de planète en planète sautons, dans des corps différents, car tout le monde vient de Grand-PÈRE et Grand-MÈRE; Les deux, mon parents aux parents de tous. Et finalement la paix viendra partout et comme boy l'a station Mir: Ce combat, celui de mon grand-père et ce qu'il m'a légué c'est le Guerre et Paix. A la Raich! et que les récits de nos censeurs ne tiennent pas la route ! Un glosk à vous tous qui nous souhaitez du bonheur, et à vous tous ! elgoog traduction de l'original Physique Chimie, Russkij Русский ₽_RussiAჼ elgoog Tålkning från wordginal Physic Chemie ღ₽ublijan $ibæ₽uAჼ ...
+
+Lee ©°₽Äჼ
