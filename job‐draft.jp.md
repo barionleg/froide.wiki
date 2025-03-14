@@ -13,6 +13,11 @@ https://github.com/barionleg/ABC_ub_particles/wiki
 ![image](https://github.com/user-attachments/assets/723dede8-16bc-456c-9f64-78008d4c9960)
 
 
+futures project e-dog & dborg: https://github.com/barionleg/froide/wiki/dborg
+
+![image](https://github.com/user-attachments/assets/379fd488-e33a-40e7-838d-fbf21cc25843)
+
+
 I wrote it for all people who have deffect of view, but suddenly I find out on different languages are different BRAILLE Code, so have to Translate to French, Georgian & Swesdish ... next project creating of a electomechanic dOg, wich could be take a care about escort of blind people & also will understand hand jests for people with hearing deffect, to understand language of jests ...  
 
 https://github.com/barionleg/dbRAIllE_Y_AW/wiki/braille-traducteurs
