@@ -1,5 +1,7 @@
 # [Welcome to the froide wiki!](https://github.com/barionleg/froide/wiki/)
 
+https://buymeacoffee.com/cardiffeleo
+
 
 https://barionleg.github.io/froide/index.html
 
