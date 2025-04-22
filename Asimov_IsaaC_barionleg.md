@@ -1,6 +1,6 @@
 [Welcome to the barionleg asimov wiki!](https://github.com/barionleg/asimov/wiki/Home/)
 
-barionleg asimov
+Asimov_IsaaC_barionleg
 
 ЯRAძiOhოв монтbuнАРр
 
