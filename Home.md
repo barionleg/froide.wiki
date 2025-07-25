@@ -4,6 +4,9 @@ https://buymeacoffee.com/cardiffeleo
 
 remembæration: https://barionleg.github.io/froide/index20230915.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9a2ad9d3-28e9-47fa-a6d7-f469e69ac5f4" />
+
+
 
 https://barionleg.github.io/froide/index.html
 
