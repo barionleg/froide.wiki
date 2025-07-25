@@ -2,6 +2,8 @@
 
 https://buymeacoffee.com/cardiffeleo
 
+remembæration: https://barionleg.github.io/froide/index20230915.html
+
 
 https://barionleg.github.io/froide/index.html
 
