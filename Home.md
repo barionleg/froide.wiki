@@ -1,5 +1,6 @@
 # [Welcome to the froide wiki!](https://github.com/barionleg/froide/wiki/)
 
+
 https://buymeacoffee.com/cardiffeleo
 
 remembæration: https://barionleg.github.io/froide/index20230915.html
@@ -13,6 +14,15 @@ https://barionleg.github.io/froide/index.html
 ![image](https://github.com/user-attachments/assets/ddae1da0-b112-4e09-b1f2-bb5405657e51)
 
 
+so I think to start somwhere and tadah .... Temph i CA or heavens SPEEDÅb
+
+https://barionleg.github.io/colorbrewerY/Clock/temphica.html
+
+<img width="967" height="248" alt="image" src="https://github.com/user-attachments/assets/75d6cd7d-554d-473a-b21b-1a68644bc4fe" />
+
+synthesis with heatzmap
+
+<img width="924" height="268" alt="image" src="https://github.com/user-attachments/assets/f9b4df8d-6c2e-49f4-808b-f50ea2647df7" />
 
 
 https://barionleg.github.io/froide/daas.html
