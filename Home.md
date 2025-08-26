@@ -43,3 +43,23 @@ https://barionleg.github.io/froide/
 ![image](https://github.com/user-attachments/assets/05b9b36d-18c3-4732-b137-b144f50966ee)
 
 
+https://barionleg.github.io/froide/journey2.html
+
+https://youtu.be/rfg91sm0IBc
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/923a684a-d7a9-4f37-a29c-866e8bea2ed5" />
+](https://youtu.be/rfg91sm0IBc)
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cae0371f-a2ff-4c8f-812d-4f6fc7415273" />
+
+https://aibolem.github.io/spacekit/examples/saturn/izifindexI.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ea82babb-17d9-449c-8bcb-1f6f16b247aa" />
+
+
+Øт_€M²₽℞ააтОირ
+
+Øт_[€M²](https://en.wikipedia.org/wiki/Energy_Multiplier_Module)₽℞ააтОირ
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/804ae80b-4d51-4d25-9859-1b00470ed44f" />
+](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
