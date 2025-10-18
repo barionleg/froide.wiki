@@ -1,5 +1,10 @@
 # [Welcome to the froide wiki!](https://github.com/barionleg/froide/wiki/)
 
+<img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/82ec1ecc-2848-47aa-8642-ca17e50efc04" />
+
+
+https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
+
 
 https://buymeacoffee.com/cardiffeleo
 
