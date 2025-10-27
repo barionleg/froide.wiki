@@ -2,6 +2,11 @@
 
 <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/82ec1ecc-2848-47aa-8642-ca17e50efc04" />
 
+ჱ = ლი ღრუბელი, ღ₽¥в€₾იㅎÅв 
+
+when genetic IngeniEuЯR Climatologærs & Meteorologærs with hi'ARTZ (hი'ARTZ doctor generalist, microbiologer)  was rejected from own places, who was 
+
+# placed by ourgneticgarandparant 🍴 at special places, to 🧢 keep 
 
 https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
 
