@@ -5,8 +5,47 @@
 ჱ = ლი ღრუბელი, ღ₽¥в€₾იㅎÅв 
 
 when genetic IngeniEuЯR Climatologærs & Meteorologærs with hi'ARTZ (hი'ARTZ doctor generalist, microbiologer)  was rejected from own places, who was 
+placed by ourgneticgarandparant 🍴 at special places, to 🧢 keep Climatcontrol on Orbit work properly, after this goes defolt ... 
 
-# placed by ourgneticgarandparant 🍴 at special places, to 🧢 keep 
+who save situation, when a few kilometer have to waiting to "buy" bread? 
+ 
+new system with openspace & off course 🥓 barcode system ... imagine how much time have modern people because they not waiting all day and sometimes all night for simple bread or milk ...  because to count by hand was impossible in short time. also to registrate what products already was gone and need to renew ... 
+
+untill today great buildings of planthouses "higlassTOWERS" used not for plant everyday stuff like salad & such ... transporting that every morning made huge traffics, when produced in planthus could be delivered by velodelivrans, cleaning out traffics on periferiques ...
+
+every "🏡 Villjers" could have own fishfarm for selfconsume or for neighbours too ... one like other sort, other like some other and so; they could exchange with products ... 
+
+... my parant invite to Georgia different people from countries with low possibilities to learn in Georgia. Nearby was learned those country possibilitys end even who have nothing material to create something, they find for them "handy" possibilities, like to kreate knifes or other stuff from skrap to sale them or change and how I view on TV 📺 they made it at home and today are masters of own handy manufactures & cooperatives ...  Invalides get places to meet each other and organise some light work atelies ....
+
+but when I was Autentificated in OSLO, NORGE & lived in Stockholm untill big experiment wich was understood by different way in different time continumes probably ... Outside observers understood, but somebody think it are not so important act in reality, and only to play my parants or grandparants epoques to have good salarys, it are more important ... to be secured under my family wing ... avoiding reality ad live in MONUMENTAL EUROPE MURSEUM ... 
+
+You everybody saw what was profeted by Handmade Intelligence 🧠 ... serial "SEE" with Jason Momoa ... My great greand parant in 6th gen. from me had name Json ЯR₾он ... не делайте мне нивижу, ясно выгравировано на клубных монетах, пущенных в обиход ...  
+
+ამ დღეებში შევეკითხეთ მე და ჩემი კარგი მეზობელი გემინის, რად ჰგავს невзелланд (дналлэевен) ITALYS? მცირე პაუზის შემდეგ კი დაგვიმოწმა, რომ მართლაც ჰგავსო ... 
+
+იცით თქვენ კვანტური განზომილებები? თუ მსგავსისაკენ რაიმე ტრანსპორტით გადავაადგილდებით, შეიცვლება ზომები და ქდგილლზე მისულნი ვერც კიშეატყობენ რომ საგრძნობლად გაიზარდნენ ან შემცირდნენ და მხოლოდ მსგავსი მინიშნებანი და მათი სწორედ გაშიფრვა მოგვცემს სრულ სურათს ...                                                                                             
+
+თქვენ არ მოგწონთ ე.წ. რუსეთი, რომელიც ღრუბლიაა და ჭაღარა სიბაერიЯРაა (არის) ... და სიბარნიაც მოვიარეთ ...
+
+წინაპრბნა და ჩვენმარooტიㅎსმა ბევრი რამ გვიანდერძეს და უმნიშვნელოვანესია საწყისი ორბიტა დвÆRgbiTT ... GeoSPACIAL ... ჩრდილოეთის და სამხრეთის ციალი ანუ AuroraBorjaLJis h²o && 🔅 ljus Ionisations 🎹 key buttons ...  
+
+განა ძროხა აძვირებს რძეს, ანდა თუ გაძვირდა ძროხას ლამძღავენ? 
+
+ე.წ. თვითმფრინავში გაგიგიათ არჩევნები? 
+
+მე სხვადასხვა მოდელირებას ვაწარმოებ და მაქსიმალურად ვცდილობ იმ ეპოქათა გაგებას ... 
+
+ყველა უნივაერსიტის ამოცანა თავისით ამოიხსნა და hePATiT C's Immunitet აღმომაჩნდა ... რაც  DER SCHWEITS (Switzerland & Switzerlang), + Schweden (SVERIGE) + FRANCE (FRANKREICH)  verified.
+
+FRÅN CE ganicourჼაო ... 
+
+  h²o generacion frÅჼ Light ... 
+
+SAAMISKA 🚩 FLAGGAN     
+
+<img width="92" height="68" alt="image" src="https://github.com/user-attachments/assets/f1c735a3-4999-440a-aef2-1b93284c9669" />
+                                                                                                                                                                                                                                                                                                            
+ ლი ბ.                                                                                                 
 
 https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
 
