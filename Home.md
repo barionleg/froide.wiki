@@ -1,5 +1,11 @@
 # [Welcome to the froide wiki!](https://github.com/barionleg/froide/wiki/)
 
+Pagination från [PC](https://github.com/barionleg/froide/wiki/PC)
+
+<img width="1361" height="314" alt="image" src="https://github.com/user-attachments/assets/676dab63-bcd0-4a47-aa9f-ae483f90799b" />
+
+___
+
 <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/82ec1ecc-2848-47aa-8642-ca17e50efc04" />
 
 ჱ = ლი ღრუბელი, ღ₽¥в€₾იㅎÅв 
