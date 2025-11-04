@@ -4,6 +4,11 @@ Pagination från [PC](https://github.com/barionleg/froide/wiki/PC)
 
 <img width="1361" height="314" alt="image" src="https://github.com/user-attachments/assets/676dab63-bcd0-4a47-aa9f-ae483f90799b" />
 
+https://barionleg.github.io/froide/
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bb2933e7-788b-4bc3-bf0e-414a7d319c5c" />
+
+
 20251028_fröide_paginah²oo²нი.ㅎ.ㅂ
 ___
 
