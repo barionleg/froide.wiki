@@ -1,6 +1,6 @@
 https://github.com/barionleg/kruk/wiki/
 
-ЗНАМЕННОЕ ПЕНИЕ ДЛЯ НАЧИНАЮЩИХ
+# [ЗНАМЕННОЕ ПЕНИЕ ДЛЯ НАЧИНАЮЩИХ](https://github.com/barionleg/froide/wiki/ЗНАМЕННОЕ_ПЕНИЕ_ДЛЯ_НАЧИНАЮЩИХ_bukvica_notacion)
 
 https://www.youtube.com/@znamennoe-penie
 
