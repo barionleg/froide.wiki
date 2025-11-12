@@ -2,7 +2,11 @@
 
 video subtitless Solar Systems like Engines of ouR SPACECRAFT: Journey, following 1 Galactic Year = 255.000.000 EARTh Cycles ARROuNd ©°lAR JÅhR (ÅR гОД):
 
+https://github.com/barionleg/froide/blob/gh-pages/subtitles_en_uR.md
 
+both video links for old &:  https://www.youtube.com/watch?v=rfg91sm0IBc
+
+& new:  https://youtu.be/NWoJH2n28S4
 
 
 Pagination från [PC](https://github.com/barionleg/froide/wiki/PC)
