@@ -8,6 +8,8 @@ both video links for old &:  https://www.youtube.com/watch?v=rfg91sm0IBc
 
 & new:  https://youtu.be/NWoJH2n28S4
 
+<img width="1365" height="674" alt="image" src="https://github.com/user-attachments/assets/4b17abde-aa83-4326-86ce-349e0699a226" />
+
 
 Pagination från [PC](https://github.com/barionleg/froide/wiki/PC)
 
