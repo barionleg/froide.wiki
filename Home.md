@@ -1,5 +1,10 @@
 # [Welcome to the froide wiki!](https://github.com/barionleg/froide/wiki/)
 
+video subtitless Solar Systems like Engines of ouR SPACECRAFT: Journey, following 1 Galactic Year = 255.000.000 EARTh Cycles ARROuNd ©°lAR JÅhR (ÅR гОД):
+
+
+
+
 Pagination från [PC](https://github.com/barionleg/froide/wiki/PC)
 
 <img width="1361" height="314" alt="image" src="https://github.com/user-attachments/assets/676dab63-bcd0-4a47-aa9f-ae483f90799b" />
